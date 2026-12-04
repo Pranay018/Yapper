@@ -1,26 +1,142 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Height breakpoints: the whole app fits on one screen, so short viewports
+   (laptops, phones with browser chrome) get a tighter layout. */
+@custom-variant short (@media (max-height: 800px));
+@custom-variant tiny (@media (max-height: 680px));
+@custom-variant micro (@media (max-height: 600px));
+
+/*
+ * Yapper design system: Lavender + White.
+ * Contrast-checked pairs (WCAG AA ≥ 4.5:1 for text):
+ *   #334155 on #F8FAFC 9.9 · #64748B on #FFFFFF 4.76 · #FFFFFF on #6D5BA6 5.68
+ *   #6D5BA6 on #F3EFFF 5.03 · #6D5BA6 on #EDE5FF 4.67
+ * #A78BFA is decorative only (rings, glows): white text on it is 2.72 (fails).
+ */
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-lavender: var(--lavender);
+  --color-lavender-soft: var(--lavender-soft);
+  --color-lavender-light: var(--lavender-light);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.5);
+  --radius-3xl: calc(var(--radius) * 2);
+
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px rgb(109 91 166 / 0.08);
+  --shadow-lift: 0 1px 2px rgb(15 23 42 / 0.05), 0 14px 32px rgb(109 91 166 / 0.16);
+
+  --animate-topic-in: topic-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-rise: rise 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-tick: tick 90ms ease-out;
+  --animate-pulse-soft: pulse-soft 900ms ease-in-out;
+
+  @keyframes topic-in {
+    from { opacity: 0; transform: translateY(8px) scale(0.98); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes tick {
+    from { opacity: 0.45; transform: translateY(5px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pulse-soft {
+    0%, 100% { transform: scale(1); }
+    40% { transform: scale(1.04); }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+:root {
+  color-scheme: light;
+  --background: #f8fafc;
+  --foreground: #334155;
+  --card: #ffffff;
+  --card-foreground: #334155;
+  --popover: #ffffff;
+  --popover-foreground: #334155;
+  --primary: #6d5ba6;
+  --primary-hover: #5e4d96;
+  --primary-foreground: #ffffff;
+  --secondary: #ede5ff;
+  --secondary-foreground: #6d5ba6;
+  --muted: #f3efff;
+  --muted-foreground: #64748b;
+  --accent: #ede5ff;
+  --accent-foreground: #6d5ba6;
+  --destructive: #b42318;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #6d5ba6;
+  --lavender: #a78bfa;
+  --lavender-soft: #ede5ff;
+  --lavender-light: #f3efff;
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--secondary);
+    color: var(--primary);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

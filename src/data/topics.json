@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "general",
+      "label": "General Knowledge",
+      "quickFire": [
+        "Maps", "Birthdays", "Umbrellas", "Time zones", "Queues",
+        "Receipts", "Handwriting", "Calendars", "Street food", "Weather forecasts",
+        "Alarm clocks", "Public transport", "Board games", "Souvenirs", "Small talk",
+        "First impressions", "Sunday evenings", "Lost and found", "Elevators", "Postcards",
+        "Rainy days", "Mirrors", "Keys", "Clocks", "Bridges"
+      ],
+      "deepResearch": [
+        "The International Date Line", "Daylight saving time", "The QWERTY keyboard layout",
+        "The Dewey Decimal System", "The Gregorian calendar reform", "How barcodes work",
+        "The Rosetta Stone", "The origins of the metric system", "Railways and standard time",
+        "The Esperanto language", "The shipping container", "The Pareto principle",
+        "Goodhart's law", "Chesterton's fence", "The Streisand effect"
+      ]
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "quickFire": [
+        "Autocorrect", "Smartphones", "Group chats", "Notifications", "Dark mode",
+        "Screen time", "Video calls", "Online reviews", "Cloud storage", "Smart speakers",
+        "Battery life", "Software updates", "Streaming", "Emoji", "Wi-Fi",
+        "Search engines", "Digital minimalism", "Robots", "Self-driving cars", "Wearables",
+        "Social media", "Algorithms", "Cybersecurity", "Artificial intelligence", "Passwords"
+      ],
+      "deepResearch": [
+        "Moore's law", "The Jevons paradox", "Conway's law", "Metcalfe's law",
+        "The Turing test", "Public-key cryptography", "The CAP theorem", "The Y2K bug",
+        "Dark patterns", "Net neutrality", "The filter bubble", "Technical debt",
+        "The ELIZA effect", "Zero-day vulnerabilities", "How large language models work"
+      ]
+    },
+    {
+      "id": "business",
+      "label": "Business",
+      "quickFire": [
+        "First jobs", "Job interviews", "Customer service", "Negotiation", "Pricing",
+        "Branding", "Teamwork", "Deadlines", "Meetings", "Remote work",
+        "Side hustles", "Feedback", "Leadership", "Mentorship", "Networking",
+        "Startups", "Advertising", "Loyalty programs", "Office culture", "Small businesses",
+        "Failure", "Competition", "Sales pitches", "Work-life balance", "Quitting"
+      ],
+      "deepResearch": [
+        "Blue ocean strategy", "The innovator's dilemma", "Freemium pricing",
+        "Economies of scale", "The principal-agent problem", "Network effects",
+        "Price anchoring", "The Peter principle", "Parkinson's law", "Opportunity cost",
+        "Planned obsolescence", "Just-in-time manufacturing", "The razor-and-blades model",
+        "Brooks's law", "Creative destruction"
+      ]
+    },
+    {
+      "id": "psychology",
+      "label": "Psychology",
+      "quickFire": [
+        "Habits", "Procrastination", "Motivation", "Boredom", "Daydreaming",
+        "Nostalgia", "Jealousy", "Curiosity", "Stress", "Gratitude",
+        "Loneliness", "Self-confidence", "Memory", "Willpower", "Dreams",
+        "Peer pressure", "Empathy", "Fear of missing out", "Comfort zones", "Overthinking",
+        "Happiness", "Patience", "Kindness", "Embarrassment", "Decision fatigue"
+      ],
+      "deepResearch": [
+        "Cognitive dissonance", "The Dunning-Kruger effect", "The spotlight effect",
+        "Learned helplessness", "The bystander effect", "Confirmation bias",
+        "The placebo effect", "The IKEA effect", "Loss aversion", "The halo effect",
+        "The Zeigarnik effect", "The Pygmalion effect", "The paradox of choice",
+        "Hedonic adaptation", "Anchoring bias"
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "quickFire": [
+        "Gravity", "Volcanoes", "The Moon", "Black holes", "Electricity",
+        "Vaccines", "Dinosaurs", "Rainbows", "Evolution", "Clouds",
+        "Magnets", "Space travel", "Fossils", "Microbes", "Light",
+        "Earthquakes", "The human brain", "DNA", "Stars", "Photosynthesis",
+        "Fire", "Mars", "Time", "Tides", "Atoms"
+      ],
+      "deepResearch": [
+        "CRISPR gene editing", "Quantum entanglement", "Dark matter",
+        "The double-slit experiment", "Plate tectonics", "Antibiotic resistance",
+        "The gut microbiome", "Epigenetics", "The Fermi paradox", "Entropy",
+        "The scientific method", "Peer review", "The replication crisis",
+        "Circadian rhythms", "mRNA vaccines"
+      ]
+    },
+    {
+      "id": "philosophy",
+      "label": "Philosophy",
+      "quickFire": [
+        "Freedom", "Truth", "Fairness", "Luck", "The good life",
+        "Honesty", "Courage", "Friendship", "Justice", "Beauty",
+        "Mortality", "Free will", "Success", "Ambition", "Forgiveness",
+        "Regret", "Meaning", "Change", "Loyalty", "Wisdom",
+        "Choice", "Duty", "Simplicity", "Certainty", "Identity"
+      ],
+      "deepResearch": [
+        "The trolley problem", "The ship of Theseus", "Plato's allegory of the cave",
+        "Stoicism", "Utilitarianism", "Existentialism", "The veil of ignorance",
+        "Pascal's wager", "The prisoner's dilemma", "The Socratic method",
+        "\"I think, therefore I am\"", "The problem of induction", "Absurdism",
+        "Moral relativism", "The experience machine"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "quickFire": [
+        "Homework", "Exams", "Favorite teachers", "School uniforms", "Group projects",
+        "Online learning", "Learning languages", "Reading", "Libraries", "Grades",
+        "Field trips", "Summer holidays", "Studying abroad", "Public speaking", "Mistakes",
+        "Learning to drive", "Practice", "Note-taking", "Lifelong learning", "Asking questions",
+        "University", "Textbooks", "Tutoring", "Self-taught skills", "Graduation"
+      ],
+      "deepResearch": [
+        "The forgetting curve", "Spaced repetition", "The Feynman technique",
+        "Bloom's taxonomy", "Growth mindset", "The Montessori method", "The Flynn effect",
+        "Deliberate practice", "The testing effect", "The learning styles myth",
+        "The protégé effect", "Cognitive load theory", "Desirable difficulties",
+        "The 10,000-hour rule", "Interleaved practice"
+      ]
+    },
+    {
+      "id": "society",
+      "label": "Society",
+      "quickFire": [
+        "Neighbors", "Traditions", "Fame", "Volunteering", "Voting",
+        "Cities", "Small towns", "Fashion trends", "Celebrities", "Public holidays",
+        "Generations", "Manners", "Public parks", "Tipping", "Weddings",
+        "Sports fans", "The news", "Community", "Privacy", "Equality",
+        "Charity", "Gossip", "Influencers", "Family dinners", "Protests"
+      ],
+      "deepResearch": [
+        "Dunbar's number", "The Overton window", "Social contract theory",
+        "The broken windows theory", "Gentrification", "Universal basic income",
+        "The gig economy", "Echo chambers", "Meritocracy", "The digital divide",
+        "Urbanization", "Soft power", "The wisdom of crowds", "Social capital",
+        "Cancel culture"
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "label": "Lifestyle",
+      "quickFire": [
+        "Morning routines", "Coffee", "Cooking", "Travel", "Minimalism",
+        "Hobbies", "Walking", "Weekends", "Music", "Exercise",
+        "Sleep", "Personal style", "Breakfast", "Houseplants", "Journaling",
+        "Gardening", "Budgeting", "Self-care", "Pets", "Moving house",
+        "Decluttering", "Comfort food", "Staying in", "Rest days", "Road trips"
+      ],
+      "deepResearch": [
+        "Hygge", "Ikigai", "The Mediterranean diet", "Blue Zones", "Intermittent fasting",
+        "The KonMari method", "Digital detox", "Habit stacking", "The FIRE movement",
+        "Wabi-sabi", "Lagom", "Slow living", "Forest bathing (shinrin-yoku)",
+        "Lifestyle creep", "Biophilic design"
+      ]
+    },
+    {
+      "id": "environment",
+      "label": "Environment",
+      "quickFire": [
+        "Recycling", "Plastic bags", "Trees", "Rainforests", "Bicycles",
+        "Electric cars", "Fast fashion", "Drinking water", "Seasons", "Wildlife",
+        "Beaches", "Composting", "Air quality", "Solar panels", "Food waste",
+        "Bottled water", "Camping", "Oceans", "Snow", "Pollution",
+        "National parks", "Bees", "Sustainable living", "Heatwaves", "Litter"
+      ],
+      "deepResearch": [
+        "The tragedy of the commons", "The carbon cycle", "Ocean acidification",
+        "The greenhouse effect", "Carbon offsets", "Rewilding", "The circular economy",
+        "Biodiversity loss", "Microplastics", "Permafrost thaw", "Coral bleaching",
+        "Urban heat islands", "The ozone layer's recovery", "Keystone species",
+        "Greenwashing"
+      ]
+    }
+  ]
+}
