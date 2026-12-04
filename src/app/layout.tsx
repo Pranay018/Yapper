@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 import { IS_INDEXABLE, SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -54,7 +55,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {/* use-credentials so Vercel Deployment Protection cookies are sent; see manifest.webmanifest/route.ts */}
         <link rel="manifest" href="/manifest.webmanifest" crossOrigin="use-credentials" />
       </head>
-      <body className="min-h-svh">{children}</body>
+      <body className="min-h-svh">
+        {children}
+        {/* Vercel Web Analytics only exists on Vercel deployments (VERCEL=1 at build);
+            locally its script would 404. */}
+        {process.env.VERCEL === "1" && <SiteAnalytics />}
+      </body>
     </html>
   );
 }

@@ -7,7 +7,7 @@ import { privacyGraph } from "@/lib/structured-data";
 
 const title = "Privacy policy";
 const description =
-  "Yapper has no accounts, no cookies, no analytics and never uses your microphone. Your practice settings are stored only in your own browser.";
+  "Yapper has no accounts, no advertising and never uses your microphone. It counts anonymous page views to see how the site is used. Your practice settings stay in your own browser.";
 
 export const metadata: Metadata = pageMetadata({ title, description, path: "/privacy" });
 
@@ -37,10 +37,33 @@ export default function PrivacyPage() {
         <h2 className={h2}>What Yapper doesn&apos;t do</h2>
         <ul className="mt-2 list-disc space-y-1.5 pl-5 text-base leading-relaxed text-foreground/90">
           <li>No accounts, sign-up or passwords.</li>
-          <li>No cookies, analytics, advertising or tracking scripts.</li>
+          <li>No advertising, no third-party cookies and no cross-site tracking.</li>
           <li>No microphone or camera access. Yapper never records you.</li>
           <li>No forms. Nothing you type or say is sent anywhere.</li>
         </ul>
+      </section>
+
+      <section>
+        <h2 className={h2}>Anonymous visit statistics</h2>
+        <p className={body}>
+          To understand how many people use Yapper and which pages they visit, the site uses{" "}
+          <a
+            href="https://vercel.com/docs/analytics/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-primary underline-offset-4 hover:underline"
+          >
+            Vercel Web Analytics
+          </a>
+          . For each page view it records the page address, the referring website, an approximate
+          location, and your device type, browser and operating system. It works without
+          third-party cookies. Visitors are counted with a hash of the request that is discarded
+          after 24 hours, and the data isn&apos;t tied to any individual or IP address.
+        </p>
+        <p className={body}>
+          It does not record your topics, settings, anything you say or do inside the practice
+          timer, or any personal information. Statistics are only visible to the site owner.
+        </p>
       </section>
 
       <section>

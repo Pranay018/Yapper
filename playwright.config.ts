@@ -1,4 +1,5 @@
 import { defineConfig, devices } from "@playwright/test";
+import { E2E_ADMIN } from "./tests/e2e/admin-env";
 
 const PORT = 3200;
 
@@ -23,5 +24,6 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 240_000,
+    env: { ...(process.env as Record<string, string>), ...E2E_ADMIN },
   },
 });

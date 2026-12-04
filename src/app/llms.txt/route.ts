@@ -8,7 +8,7 @@ export function GET() {
 
 > ${SITE_DESCRIPTION}
 
-Yapper is a free, browser-based impromptu speaking practice tool. There is no account, no microphone access and no data collection; settings are stored only in the user's browser.
+Yapper is a free, browser-based impromptu speaking practice tool. There is no account and no microphone access; settings are stored only in the user's browser. The site counts anonymous, cookie-free page views (Vercel Web Analytics).
 
 ## Key facts
 

@@ -38,6 +38,13 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains" },
 ];
 
+// Private admin area: never indexed or cached by shared caches. (Authentication
+// itself is enforced in src/proxy.ts, the pages and the route handlers.)
+const adminHeaders = [
+  { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" },
+  { key: "Cache-Control", value: "private, no-store" },
+];
+
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
@@ -45,7 +52,14 @@ const nextConfig: NextConfig = {
   // Hide the idle dev-tools badge. Compile/runtime errors still show in dev.
   devIndicators: false,
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      { source: "/admin/:path*", headers: adminHeaders },
+      { source: "/api/admin/:path*", headers: adminHeaders },
+    ];
+  },
+  async redirects() {
+    return [{ source: "/admin", destination: "/admin/analytics", permanent: false }];
   },
   turbopack: {
     rules: {
