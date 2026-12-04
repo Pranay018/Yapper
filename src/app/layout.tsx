@@ -50,6 +50,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${jakarta.variable} ${instrument.variable}`}>
+      <head>
+        {/* use-credentials so Vercel Deployment Protection cookies are sent; see manifest.webmanifest/route.ts */}
+        <link rel="manifest" href="/manifest.webmanifest" crossOrigin="use-credentials" />
+      </head>
       <body className="min-h-svh">{children}</body>
     </html>
   );
